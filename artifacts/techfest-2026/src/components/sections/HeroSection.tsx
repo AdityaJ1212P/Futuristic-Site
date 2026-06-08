@@ -97,17 +97,6 @@ export function HeroSection() {
       </div>
 
       <div className="relative z-10 flex flex-col items-center text-center px-4 pt-16">
-        <motion.div
-          initial={{ opacity: 0, y: -20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8 }}
-          className="px-4 py-1 rounded-full border border-cyan-500/50 bg-cyan-500/10 mb-8 backdrop-blur-sm"
-        >
-          <span className="font-sans text-cyan-400 text-xs md:text-sm tracking-[0.2em] uppercase font-semibold">
-            JANUARY 14-16, 2026 • IIT BOMBAY
-          </span>
-        </motion.div>
-
         <motion.h1
           initial={{ opacity: 0, y: 60 }}
           animate={{ opacity: 1, y: 0 }}
