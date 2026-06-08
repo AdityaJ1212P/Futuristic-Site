@@ -1,0 +1,127 @@
+Design and develop a futuristic 3D interactive website for Techfest 2026, IIT Bombay, India's largest science and technology festival.
+
+Theme: "Beyond Reality: Engineering the Future"
+
+The website should feel like a next-generation digital experience rather than a traditional website. Visitors should feel as if they are exploring a futuristic technological universe powered by innovation, AI, robotics, space technology, sustainability, and advanced engineering.
+
+Design Requirements:
+
+• Fully immersive 3D experience using Three.js, React Three Fiber, GSAP, and WebGL.
+• Cinematic landing page with a massive 3D Techfest 2026 logo emerging from a futuristic digital city.
+• Smooth scroll-based storytelling similar to award-winning Awwwards websites.
+• Dynamic camera movements tied to scrolling.
+• Parallax effects and depth transitions.
+• Interactive particle systems, holographic interfaces, glowing neon elements, and volumetric lighting.
+• Premium dark theme with electric blue, cyan, violet, and silver accents.
+
+Homepage Experience:
+
+As users enter the website:
+
+1. A spaceship approaches IIT Bombay from outer space.
+2. The camera flies through futuristic technological portals.
+3. The Techfest 2026 logo assembles from floating particles.
+4. AI-generated voice introduction welcomes visitors.
+5. Scroll begins a cinematic journey through different sections.
+
+Sections:
+
+1. HERO SECTION
+
+   * Giant rotating 3D Techfest logo
+   * Animated tagline:
+     "Techfest 2026 — Beyond Reality"
+   * Dynamic particle background
+   * Floating futuristic UI panels
+
+2. ABOUT TECHFEST
+
+   * Interactive 3D IIT Bombay campus model
+   * Timeline showing 30+ years of innovation
+   * Scroll-triggered animations revealing milestones
+
+3. COMPETITIONS
+
+   * Floating holographic cards
+   * Categories:
+     Robotics
+     AI & Machine Learning
+     Coding
+     Aerospace
+     Sustainability
+     Electronics
+   * Cards expand into immersive 3D experiences on hover
+
+4. EXHIBITIONS
+
+   * Virtual futuristic exhibition hall
+   * Users navigate through technology showcases
+   * Interactive displays and animated technology demos
+
+5. SPEAKERS & GUESTS
+
+   * Holographic stage environment
+   * Floating speaker profiles
+   * Dynamic spotlight effects
+
+6. WORKSHOPS
+
+   * Interactive futuristic laboratory
+   * Animated learning pathways
+   * Technology-themed visual storytelling
+
+7. SPACE ZONE
+
+   * Planetary system with interactive planets
+   * Space missions and aerospace innovations
+   * Cosmic particle effects
+
+8. AI CITY
+
+   * Futuristic cyberpunk city
+   * Autonomous vehicles
+   * Smart buildings
+   * AI-powered digital ecosystem
+
+9. EVENT TIMELINE
+
+   * 3D journey through event schedule
+   * Dynamic camera fly-through
+   * Animated milestones
+
+10. SPONSORS
+
+    * Floating holographic sponsor logos
+    * Interactive light reflections
+
+11. REGISTRATION
+
+    * Futuristic glassmorphism registration portal
+    * Animated forms
+    * Interactive success animations
+
+Technical Requirements:
+
+• React.js + Next.js
+• Three.js + React Three Fiber
+• GSAP ScrollTrigger
+• Framer Motion
+• WebGL shaders
+• Responsive for desktop, tablet, and mobile
+• 60 FPS optimized performance
+• Smooth page transitions
+• Lazy-loaded 3D assets
+• Advanced lighting and post-processing effects
+
+Visual Inspiration:
+
+• Apple Vision Pro website
+• Tesla Cybertruck launch experience
+• SpaceX interactive storytelling
+• Iron Man holographic interfaces
+• Cyberpunk 2077 aesthetics
+• Sci-fi movies such as Interstellar, Tron Legacy, and Ready Player One
+
+Expected Outcome:
+
+A world-class, award-winning, Awwwards-level interactive website that showcases Techfest IIT Bombay 2026 as a futuristic technology universe. The experience should be cinematic, immersive, highly interactive, visually stunning, and memorable, making visitors feel they are stepping into the future of science and technology.
